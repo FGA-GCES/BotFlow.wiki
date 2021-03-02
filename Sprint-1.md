@@ -40,6 +40,8 @@ O planejamento realizado no início da sprint resultou na escolha das seguintes 
 | #143 | Save button is disabled on valid cases | Amanda Muniz e Letícia Karla Araújo | Fechada* |
 | #128 | Dialog list is not updated after certain operations | Amanda Muniz e Letícia Karla Araújo | Fechada* |
 | #146 | Write tests | Weiller | Aberta |
+| #95 | Configurar CI/CD | Gabriel | Aberta |
+| #149 | Remove all LAPPIS and TAIS info from code | Gabriel | Aberta |
 
 Obs.: As issues #143 e #128 foram fechadas depois de reunião com o Product Owner, uma vez que os bugs descritos já tinham sido consertados. 
 
@@ -49,7 +51,7 @@ Esse planejamento foi realizado depois de verificado a necessidade de refatorar 
 
 | Número das issues analisadas  | Responsável | Status |
 | -------- | -------- | -------- |
-| #95 #149 #76 #48 | Gabriel | Em análise |
+| #95 #149 #76 #48 | Gabriel | #95 analise realizada, 149# necessita-se de um melhor esclarecimeto. 76# e #48 ainda em análise. |
 | #145 #151 #150 #122 | Miguel Alves | #145 analisada e corrigida, porém não foi aberto PR, o restante está em análise. |
 | #113 #28 #114 #119 #24 | Amanda Muniz | Analisadas |
 | #148 #67 #121 #115 | Lude | Em análise |
@@ -79,8 +81,8 @@ Obs.: O detalhamento de cada uma dessas issues pode ser visto nas tabelas de ref
 | #29 | Clone story | Necessita análise | Letícia |
 | #35 | Basic story filtering | Necessita análise | Letícia |
 | #146 | Write tests | Mudança de planejamento da sprint | Weiller |
-| #95 | Configurar CI/CD | Necessita análise | Gabriel |
-| #149 | Remove all LAPPIS and TAIS info from code | Necessita análise | Gabriel |
+| #95 | Configurar CI/CD | Houve a tentativa de se inicializar o CI/CD usando o Travis, porém, somente o stage de build foi finalizado e, apenas repositório do front-end. | Gabriel |
+| #149 | Remove all LAPPIS and TAIS info from code | É necessário que haja uma melhor descrição sobre a issue | Gabriel |
 | #76 | Document the new architecture | Necessita análise | Gabriel |
 | #48 | Document API endpoit usage | Necessita análise | Gabriel |
 | #142 | Exported files are invalid | Necessita análise | Kalebe |
@@ -98,7 +100,8 @@ Apesar dos problemas e questões descritas acima, algumas issues puderam ser fec
 | #119 | Edit name utter | O código que resolve a issue já está na master e o software funciona como esperado. | Amanda Muniz |
 | #24 | List stories | Foi possível encontrar um pull request aceito que resolvia a issue. O código se encontra na master.| Amanda Muniz |
 |  #157    |    Configuration problem breaks dev environment | Correção da configuração de conexão entre frontend e api | Amanda Muniz e Miguel Alves|
-
+|  #33    |    Advanced deleting | Correção ao deletar utters e intents. Já está corrigido. | Letícia Karla Araújo|
+|   #146   |   Write tests   |    A issue não tem descrição nenhuma. Assim como, não tem a especificação se os testes são de Frontend ou Backend, e quais frameworks usados. Foram criadas issues substitutivas.| Letícia Karla Araújo|
 ## Issues Abertas
 
 | Número da Issue  | Issue | Justificativa | Responsável|
@@ -106,17 +109,21 @@ Apesar dos problemas e questões descritas acima, algumas issues puderam ser fec
 |  #155    |    Create Unit tests for the frontend   |   Detalhamento da issue #155.   | Letícia Karla Araújo|
 |  #156    |    Create Unit tests for the backend   |   Detalhamento da issue #156.   | Letícia Karla Araújo|
 |  #157    |    Configuration problem breaks dev environment #157.  | Detalhamento da Issue #157| Amanda Muniz e Miguel Alves|
+| #76 | Document the new architecture | Detalhamento da issue #76 | Gabriel |
+| #48 | Document API endpoit usage | Detalhamento da issue #48 | Gabriel |
 
 ## Issues Mantidas
 
 | Número da Issue  | Issue | Justificativa | Responsável|
 | -------- | -------- | -------- | -------- |
-| #145 | Ignore empty questions when inserting/editing intents | O erro descrito realmente é válido e está presente no projeto mesmo em sua versão atual. A correção se faz necessária. | Miguel Alves |
-|      |      |      | |
+| #145 | Ignore empty questions when inserting/editing intents | O erro descrito realmente é válido e está presente no projeto mesmo em sua versão atual. A correção se faz necessária. | Miguel Alves 
+| #35 | Basic story filtering| A melhoria descrita realmente é válida. | Letícia Karla Araújo|
+| #95 | Configurar CI/CD | Issue inicialmente iniciada, porém não finalizada. Precisará ser refeita. | Gabriel |
+
 
 ## Issues mantidas que precisam de melhorias na descrição
 
 | Número da Issue  | Issue | Justificativa | Responsável|
 | -------- | -------- | -------- | -------- |
-|   #146   |   Write tests   |    A issue não tem descrição nenhuma. Assim como, não tem a especificação se os testes são de Frontend ou Backend, e quais frameworks usados. | Letícia Karla Araújo|
 | #122 | Bug campo de filtro no Chrome | Necessita de uma descrição acerca do bug relatado. Esta issue está marcada como "Awaiting Review", porém não pode ser checada devido a falta de descrição. | Miguel Alves |
+| #149 | Remove all LAPPIS and TAIS info from code | É necessário que haja uma melhor descrição sobre a issue | Gabriel |
