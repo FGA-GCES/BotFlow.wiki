@@ -37,6 +37,8 @@
 | #157 | Configuration problem breaks dev environment | Miguel Alves e Amanda Muniz |
 | #166 | Feature/new ci workflow (front-end) |  Gabriel Filipe Manso |
 | #167 | Fix front-end docker |  Gabriel Filipe Manso |
+| #25 (back-end) | Remove all LAPPIS and TAIS info from code |  Gabriel Filipe Manso |
+
 
 ## Issues Criadas - Sprint 2
 | Número da Issue | Descrição | Motivo da criação | Responsável
@@ -45,5 +47,3 @@
 | #165    | Front-end docker failing |  As modificações dos códigos não estão refletindo na aplicação por porblemas no Docker | Gabriel Filipe Manso |
 
 ## Problemas da Sprint 2
-
-O backlog do projeto estava desorganizado de forma que não era possível saber quais issues estavam resolvidas e quais deveriam ser solucionadas. 
